@@ -14,13 +14,15 @@
 <img width="600" height="550" alt="Schematic" src="Images/Schematic.png" />
 
 * The layers separated (front and back):
-<img width="49%" alt="PCB front" src="Images/PCB%20front.png" />
-<img width="49%" alt="PCB back" src="Images/PCB%20back.png" />
+
+<img width="50%" alt="PCB front" src="Images/PCB%20front.png" />
+<img width="47.8%" alt="PCB back" src="Images/PCB%20back.png" />
 
 
 * The 3d model of the PCB (front and back):
-<img width="49%" alt="PCB 3D front" src="Images/PCB%203D%20front.png" />
-<img width="49%" alt="PCB 3D back" src="Images/PCB%203D%20back.png" />
+
+<img width="48.5%" alt="PCB 3D model front" src="Images/PCB%203D%20model%20front.png" />
+<img width="49.4%" alt="PCB 3D model back" src="Images/PCB%203D%20model%20back.png" />
 
 --- 
 ### BOM
