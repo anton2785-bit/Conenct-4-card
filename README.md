@@ -46,6 +46,7 @@
 | [5.1 kΩ 1% resistor, 0603](https://store.comet.bg/en/Catalogue/Product/4412/) | Uni Ohm | 20 pcs  | $0.20 |
 | **Parts from Comet, without VAT** | | | **$29.35** |
 | **Parts from Comet, with VAT** | | | **$35.22** |
+|**All parts total**| | |**$43.22**|
 
 --- 
 ### Assembly Instructions
