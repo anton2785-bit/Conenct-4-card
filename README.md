@@ -15,14 +15,18 @@
 
 * The layers separated (front and back):
 
+<p>
 <img width="50%" alt="PCB front" src="Images/PCB%20front.png" />
 <img width="47.8%" alt="PCB back" src="Images/PCB%20back.png" />
+</p>
 
 
 * The 3d model of the PCB (front and back):
 
+<p>
 <img width="48.5%" alt="PCB 3D model front" src="Images/PCB%203D%20model%20front.png" />
 <img width="49.4%" alt="PCB 3D model back" src="Images/PCB%203D%20model%20back.png" />
+</p>
 
 --- 
 ### BOM
@@ -44,6 +48,18 @@
 | **Parts from Comet, with VAT** | | | **$35.22** |
 
 --- 
+### Assembly Instructions
+1. Solder the USB-C port, both chips and the small parts on the back of the PCB, following the KiCad files. Check that the 5V and GND pads are not shorted.
+2. Plug in the USB-C cable. A new COM port (CH340) should appear on the computer. (If it doesn't, flip the plug, install the CH340 driver or check the soldering)
+3. Unplug it and solder the 42 LEDs from the back. Match the cut corner of each LED with the one drawn on the PCB and be quick, because they break if they get too hot.
+4. Put the 4 buttons in from the front, solder them on the back and cut the long legs.
+5. Upload the code and the card is ready to use, ENJOY!
+
+### Code
+* The code is not here yet. I will make it once the PCB comes, so I can test it on the real board.
+* It will be uploaded through the same USB-C port, so no extra programmer is needed. The LEDs stay off until then.
+
+---  
 ### Credits 
 * Designed and built by (Anton/ Anton-2785-bit) 
 * Inspired by one reel and photos 
